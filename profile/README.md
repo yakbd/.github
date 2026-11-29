@@ -22,8 +22,7 @@ and YAKBD builds it into native, installable layouts and converts existing layou
 
 | platform | state |
 |---|---|
-| Windows, macOS, Linux | today |
-| Android, iOS, ChromeOS, Keyman | planned |
+| Windows, macOS, Linux, ChromeOS, Android, iOS, Keyman | today |
 
 | repository | what it is |
 |---|---|
