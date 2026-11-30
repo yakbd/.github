@@ -31,4 +31,4 @@ and YAKBD builds it into native, installable layouts and converts existing layou
 | [`kbl-spec`](https://github.com/yakbd/kbl-spec) | the `.kbl.json` format, its JSON Schema and checker |
 | [`yakbd.github.io`](https://github.com/yakbd/yakbd.github.io) | the website |
 
-A preview, MIT-0. [Contributing](https://yakbd.github.io/contributing).
+Version 0.4, MIT-0. [Contributing](https://yakbd.github.io/contributing).
