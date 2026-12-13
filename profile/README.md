@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>Y</strong>et <strong>A</strong>nother <strong>K</strong>ey<strong>B</strong>oard <em>layout</em> <strong>D</strong>esigner<br>
-  Design a keyboard layout once. Install it everywhere.
+  One file defines a keyboard layout. You add the targets it is built for.
 </p>
 
 <p align="center">
@@ -17,10 +17,11 @@
 
 ---
 
-YAKBD is an open-source keyboard layout designer. A layout lives in one open file, [`.kbl.json`](https://yakbd.github.io/spec/),
-and YAKBD builds it into native, installable layouts and converts existing layouts from their formats.
+YAKBD is an open-source keyboard layout designer. A layout lives in one open file, [`.kbl.json`](https://yakbd.github.io/spec/).
+The file adds the targets it is built for; each target is a translation with its own settings that reports what it
+loses. YAKBD builds each added target into native, installable layouts and converts existing layouts into the file.
 
-| platform | state |
+| target | state |
 |---|---|
 | Windows, macOS, Linux, ChromeOS, Android, iOS, Keyman | today |
 | programmable keyboards: QMK `keymap.json`, VIA and Vial saved layouts; Kanata | today |
