@@ -6,7 +6,7 @@ and converts existing layouts from their formats. Its aim is that a custom or mi
 shared and kept up to date by anyone, on every platform, without depending on a single vendor's tool. Which platforms
 are supported today, and the documentation of every part, is on the website: https://yakbd.github.io/.
 
-Questions, bug reports and pull requests are all welcome in every YAKBD repository. Every project is at version 0.4,
+Questions, bug reports and pull requests are all welcome in every YAKBD repository. Every project is at a 0.x version,
 before 1.0: the format, the tool and the editor may still change between versions.
 
 | repository | what it holds |
@@ -60,7 +60,7 @@ unchanged:
 ## `yakbd/kbl-spec`: the format
 
 - **Spec question**: something in `SPEC.md` or a target document is unclear, missing or contradicts itself.
-- **Schema bug**: `schema/0.4/kbl.schema.json` accepts a file the specification forbids, or rejects one it allows.
+- **Schema bug**: `schema/<version>/kbl.schema.json` accepts a file the specification forbids, or rejects one it allows.
   `SPEC.md` wins over the schema, so such a difference is fixed in the schema.
 
 Checks, on Node.js 22, from the repository root:

@@ -23,6 +23,8 @@ and YAKBD builds it into native, installable layouts and converts existing layou
 | platform | state |
 |---|---|
 | Windows, macOS, Linux, ChromeOS, Android, iOS, Keyman | today |
+| programmable keyboards: QMK `keymap.json`, VIA and Vial saved layouts; Kanata | today |
+| `.dof` and akl.gg layout files (read and written) | today |
 
 | repository | what it is |
 |---|---|
@@ -31,4 +33,4 @@ and YAKBD builds it into native, installable layouts and converts existing layou
 | [`kbl-spec`](https://github.com/yakbd/kbl-spec) | the `.kbl.json` format, its JSON Schema and checker |
 | [`yakbd.github.io`](https://github.com/yakbd/yakbd.github.io) | the website |
 
-Version 0.4, MIT-0. [Contributing](https://yakbd.github.io/contributing).
+Free and open source (MIT-0). [Contributing](https://yakbd.github.io/contributing).
