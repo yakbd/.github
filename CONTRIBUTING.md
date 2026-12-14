@@ -2,7 +2,7 @@
 
 Thank you for helping. YAKBD is an open-source keyboard layout designer. One open file, `.kbl.json`, defines a
 keyboard layout and adds the targets it is built for. Each target (an operating system, a keyboard tool or a file
-format) is a translation with its own settings that reports what it loses; YAKBD builds each added target into a
+format) is a translation with its own settings that reports what it loses. YAKBD builds each added target into a
 native, installable layout, and converts existing layouts into the file. Which targets exist today, and the
 documentation of every part, is on the website: https://yakbd.github.io/.
 
@@ -44,11 +44,11 @@ what you contribute, you did **not** use:
 
 Every fact about Windows (layout DLLs, Windows behaviour, installation, `.klc` files) needs a **public source** you
 cite (a public Microsoft documentation page, for example) or a **measurement**: a test on a Windows machine that you
-describe well enough for someone else to repeat it. A fact you only remember is not enough; open an issue instead.
+describe well enough for someone else to repeat it. A fact you only remember is not enough. Open an issue instead.
 How each repository was written, and from which sources, is recorded in its `CLEAN-ROOM.md`.
 
-For **macOS, Linux and every later platform other than Windows** the rule is different; the Windows rule above is
-unchanged:
+For **macOS, Linux and every later platform other than Windows** the rule is different (the Windows rule above is
+unchanged):
 
 - **any public source may be read**: documentation, specifications, public repositories and source code of any
   licence (GPL included), public mirrors of headers, and reference tools for their behaviour;
@@ -69,7 +69,7 @@ Checks, on Node.js 22, from the repository root:
     npm test                         # tsc + schema freshness + checker; this is what CI runs
 
 - Edit the schema source `src/schema.ts`, never the generated schema, and run `npm run gen`.
-- A design decision becomes the next numbered entry of `DECISIONS.md`, with its reason; entries are never
+- A design decision becomes the next numbered entry of `DECISIONS.md`, with its reason. Entries are never
   renumbered. A question for the maintainers goes to `OPEN-QUESTIONS.md`, with a recommendation.
 - A change to the format's shape gets a line in the changelog of `STATUS.md`. What may change in 0.x, and how, is
   in [`COMPATIBILITY.md`](https://github.com/yakbd/kbl-spec/blob/main/COMPATIBILITY.md).
@@ -101,7 +101,7 @@ The targets, their checks and how to keep a finding as a test are in
   `go run ./tools/buildstub` and commit it with the change.
 - An intended change of test output is regenerated with `-update`, and the diff reviewed.
 - Windows behaviour is tested in disposable Windows virtual machines with the bundles under `tools/`. A change that
-  needs such a test says so in the pull request; a maintainer runs it.
+  needs such a test says so in the pull request, and a maintainer runs it.
 
 ### Reporting a layout bug
 

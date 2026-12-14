@@ -17,8 +17,8 @@
 
 ---
 
-YAKBD is an open-source keyboard layout designer. A layout lives in one open file, [`.kbl.json`](https://yakbd.github.io/spec/);
-each target the file adds is a translation with its own settings that reports what it loses.
+YAKBD is an open-source keyboard layout designer. A layout lives in one open file, [`.kbl.json`](https://yakbd.github.io/spec/).
+Each target the file adds is a translation with its own settings that reports what it loses.
 
 | target | state |
 |---|---|
