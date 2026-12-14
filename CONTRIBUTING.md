@@ -141,8 +141,10 @@ Please attach:
 
 1. **Your system**: the operating system and its version (for example Windows 11 24H2, macOS 15.2, Ubuntu 24.04),
    and on Linux the desktop and session (for example GNOME on Wayland, KDE Plasma on X11).
-2. **The editor and its style**: the editor's version (from its About box, or the release you downloaded) and the style it runs with (FluentWinUI3,
-   macOS or Fusion, or what `QT_QUICK_CONTROLS_STYLE` names), and whether the app was in light or dark appearance.
+2. **The editor and its style**: the editor's version and the style it runs with (its About box shows both; the
+   release you downloaded also names the version). The style is `winui3`, `windows11` or, with high contrast,
+   `fusion` on Windows, `macos` on macOS, the one the desktop picks on Linux, or the one the `-style` option or
+   `QT_STYLE_OVERRIDE` names. Also say whether the app was in light or dark appearance.
 3. **A screenshot** of the problem.
 4. **What you did and what happened**: the steps, and the layout file if it matters (or the smallest one that still
    shows the problem).
