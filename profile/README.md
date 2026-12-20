@@ -22,7 +22,7 @@ Each target the file adds is a translation with its own settings that reports wh
 
 | target | state |
 |---|---|
-| Windows, macOS, Linux, ChromeOS, Android, iOS, Keyman | today |
+| Windows, macOS, Linux (XKB and keyd), ChromeOS, Android, iOS, Keyman | today |
 | programmable keyboards: QMK `keymap.json`, VIA and Vial saved layouts; Kanata | today |
 | `.dof` and akl.gg layout files (read and written) | today |
 
